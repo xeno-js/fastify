@@ -51,15 +51,16 @@ export class FastifyHttpFactory<
           })
 
           if (Guards.isDefined(routeResult)) {
-            FastifyRequestMapper.mapResponse(
+            return FastifyRequestMapper.mapResponse(
               reply,
               routeResult.status,
               routeResult.data,
               routeResult.headers,
+              routeResult.bodyFormat,
             )
           }
         } catch (error: unknown) {
-          FastifyRequestMapper.mapResponse(reply, STATUS_CODES.INTERNAL_SERVER_ERROR, {
+          return FastifyRequestMapper.mapResponse(reply, STATUS_CODES.INTERNAL_SERVER_ERROR, {
             error: (error as Error).message,
           })
         }
