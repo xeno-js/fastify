@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/xeno-js/fastify/compare/v2.0.0...v2.1.0) (2026-12-20)
+
+### Features
+
+- **fastify:** stream binary http responses
+  ([27d407b](https://github.com/xeno-js/fastify/commit/27d407b3962c683f4986e0fae1ce702644b7d0a6))
+
 # [2.0.0](https://github.com/xeno-js/fastify/compare/v1.0.3...v2.0.0) (2026-10-24)
 
 ## [1.0.3](https://github.com/xeno-js/fastify/compare/v1.0.2...v1.0.3) (2026-10-09)
